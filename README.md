@@ -90,15 +90,17 @@ Customer support kit for e-commerce stores, agencies and small businesses: 16-pa
 
 Offline tool (Python 3.9+, Windows/macOS/Linux) that reads a contract register CSV and calculates each contract's notice deadline, days remaining and action status (notice deadline missed, due now, prepare, review before renewal, data issue), rolling auto-renewing contracts forward by their renewal term. Produces CSV, HTML, Markdown and JSON reports. Includes a 15-page guide, register template, renewal decision log, clause review worksheet, 5 letter/email templates and sample data. Runs locally; no subscription. Administrative tool, not legal advice.
 
-- Price: £39.00 / €45.00 (one checkout link for both currencies)
-- Checkout: https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f
+- Price: £39.00 / €45.00
+- Buy in GBP (£39.00): https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f
+- Buy in EUR (€45.00): https://buy.stripe.com/cNicN43bSdHbfE1cG23oA0A
 
 ### 13. Supplier Onboarding & Due-Diligence Scoring Kit (Offline Scoring Tool + Templates)
 
 Offline scoring tool (Python 3.9+, Windows/macOS/Linux) that combines supplier, document and score CSV files with 9 weighted due-diligence criteria to produce a weighted score, document completeness, expired/expiring document flags, risk band (LOW / MEDIUM / HIGH / INCOMPLETE) and a decision suggestion for the approver. CSV, HTML, Markdown and JSON reports. Includes a 17-page guide with a 0-5 scoring rubric, 20-question supplier questionnaire, document checklist by supplier type, approval record and sample data. Scores only recorded information; performs no external checks. Not legal advice.
 
-- Price: £34.00 / €39.00 (one checkout link for both currencies)
-- Checkout: https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g
+- Price: £34.00 / €39.00
+- Buy in GBP (£34.00): https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g
+- Buy in EUR (€39.00): https://buy.stripe.com/eVq28qcMsauZ9fD0Xk3oA0B
 
 ### 14. SaaS Subscription & Licence Spend Audit Kit (Offline Audit Tool + Templates) — Choose Your Price
 
@@ -106,6 +108,95 @@ Offline audit tool (Python 3.9+, Windows/macOS/Linux) that reads a subscription 
 
 - Price: Choose your price: suggested £19 / €22, minimum £7 / €8
 - Pay in GBP: https://buy.stripe.com/dRm28qcMs5aFfE19tQ3oA0h · Pay in EUR: https://buy.stripe.com/bJedR827O7iNbnL7lI3oA0i
+
+### 15. ADRIAN GLOBAL AI TAPCIUC – AI Workflow Quality Kit
+
+Digital kit for checking the quality of AI workflows: it helps a team test AI-generated customer replies before they reach customers and spot invented prices, conflicting dates and replies that need approval. Includes a 10-page PDF guide with a five-step review method and eight scoring criteria, a CSV scorecard, eight fictional scenarios and an answer key. Newly prepared December 2026 English edition. AI output should be checked by a person before use.
+
+- Price: £14.99 / €17.99
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/quality-kit.html
+- Buy in GBP: https://buy.stripe.com/cNi28q27OcD70J7dK63oA00 · Buy in EUR: https://buy.stripe.com/14A14mcMsgTn9fDaxU3oA0j
+
+### 16. IT Asset Inventory & Lifecycle Register (Offline Browser Tool + Templates)
+
+Self-contained offline tool that opens in any web browser (no installation, no internet) for keeping an IT asset register: import or edit a CSV register of laptops, phones, monitors, servers and other equipment, and see ACTION/ATTENTION flags for duplicate asset IDs, tags or serial numbers, invalid dates, missing status, assets in use without an assigned person, lost or stolen assets, warranties expired or ending soon, and refresh dates overdue or due soon. Summaries by status and category, purchase cost totals per currency, filters, search, CSV exports, JSON backup and print. Includes a 14-page guide, register template, assignment form, movement log, disposal record, stocktake sheet and fictional sample data. Administrative tool, not financial or legal advice.
+
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/it-asset-inventory-lifecycle-register.html
+- Price: £29.00 / €34.00 (one checkout link)
+- Checkout: https://buy.stripe.com/14AaEW4fW0Up63r21o3oA0t
+
+### 17. Small Business Cybersecurity Readiness Self-Assessment (Offline Browser Tool + Templates)
+
+Self-contained offline self-assessment that opens in any web browser: 37 weighted control questions in 8 domains (accounts and MFA, devices and updates, backups, email and payments, access and leavers, network and remote access, data protection, incident readiness). Answers Yes / Partly / No / N/A produce a weighted readiness score, a band, scores per domain and a prioritised action plan with owner and target date. CSV export, JSON backup and printable report. Includes a 15-page guide, answer sheet with all 37 questions, action plan, incident contact sheet, incident log, joiner-mover-leaver checklist and backup restore test log. Self-assessment based on your own answers; not an audit, penetration test, certification or guarantee of protection.
+
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/small-business-cybersecurity-readiness-assessment.html
+- Price: £34.00 / €39.00 (one checkout link)
+- Checkout: https://buy.stripe.com/6oUeVc7s8cD73Vj9tQ3oA0u
+
+### 18. Data Cleaning & Quality Check Kit (Offline Browser Tool + Templates) — Choose Your Price
+
+Self-contained offline tool that opens in any web browser and checks CSV files for leading/trailing and repeated spaces, exact duplicate rows, duplicate values in a chosen key column, invalid, non-standard, ambiguous and mixed date formats, email format problems, unrecognised numbers, currency symbols in numbers, mixed decimal formats and inconsistent capitalisation. Shows a column profile and issue list with row numbers, and lets you preview and download a cleaned CSV (trim, collapse spaces, remove exact duplicates, convert dates to YYYY-MM-DD with day-first or month-first option, optional number normalisation and Title Case) without changing the original file. Includes a 14-page guide, fictional sample file, data quality rules register, cleaning log and pre-import checklist. Customer chooses the price (suggested £15 / €17, minimum £5 / €6). Flags issues for a person to review; no accuracy results guaranteed.
+
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/data-cleaning-quality-check-kit.html
+- Price: Choose your price: suggested £15 / €17, minimum £5 / €6
+- Pay in GBP: https://buy.stripe.com/9B64gydQwfPj2Rf7lI3oA0v · Pay in EUR: https://buy.stripe.com/dRmfZgcMs5aF9fDdK63oA0w
+
+### 19. Construction Variation, Change Order & Delay Register (Offline Tracker + Templates)
+
+Offline register for construction variations, change orders, site instructions and delay events across multiple projects. It calculates notice due dates and response due dates from the periods you enter for each contract (calendar or working days), and flags ACTION items such as overdue notices, verbal instructions without written confirmation, duplicate references and missing or invalid data, and ATTENTION items such as deadlines coming up, overdue responses and approved items without an approved value. It shows pending, disputed and approved values per currency and a summary by project, and prepares drafts for confirmation of verbal instructions, variation or change notices and delay notices, with placeholders for your contract wording. Includes an offline HTML tool, an 11-page PDF guide, an empty register template, a fictional sample register, three notice and confirmation templates, a change valuation build-up, a delay event record, a notice and correspondence log, a weekly commercial review checklist, a README and terms of purchase. Runs locally in the browser, with no installation or internet connection. ZIP download. Administrative record-keeping aid only, not legal or commercial advice.
+
+- Price: £39.00 / €45.00
+- Buy on Stripe: https://buy.stripe.com/bJe7sKfYE7iNfE1cG23oA0x
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/construction-variation-change-order-delay-register.html
+
+### 20. Multi-Site Subcontractor Coordination & Compliance Control System (Offline Tool + Templates) — Choose Your Price
+
+Offline control system for subcontractors working across multiple sites. Four linked registers cover sites and their requirements, subcontractors, compliance documents and site assignments. A mobilisation gate marks each assignment CLEARED, ATTENTION or NOT CLEARED, with the reasons, such as missing or expired documents, insurance limits below the site minimum, additional insured not confirmed, or induction or approvals not recorded. It tracks document expiries, including documents that expire during the planned period on site, shows a three-week lookahead coloured by gate result, detects work-area clashes, summarises site readiness by country and prepares document request drafts listing missing, expired and expiring documents for each subcontractor. Includes an offline HTML tool, an 11-page PDF guide, four empty register templates, four fictional sample CSV files, a subcontractor prequalification questionnaire, a pre-mobilisation checklist, a site induction record, a weekly coordination meeting log, a document request log, JSON backup and CSV import/export, and a README and terms of purchase. Runs locally in the browser, with no installation or internet connection. ZIP download. Customer chooses the price (suggested £34 / €39, minimum £17 / €19). Administrative coordination aid only; it checks the records you enter and does not verify documents with insurers or authorities. Not legal, insurance or health-and-safety advice.
+
+- Price: Choose your price: suggested £34 / €39, minimum £17 / €19
+- Pay in GBP: https://buy.stripe.com/bJebJ0fYE46BcrPfSe3oA0y · Pay in EUR: https://buy.stripe.com/8x29AS5k08mR3VjfSe3oA0z
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/multi-site-subcontractor-coordination-compliance-control.html
+
+### 21. University Study & Exam Planner with Spaced Repetition Flashcards (Offline Browser Tool + Templates)
+
+Offline study and exam planner for university, college and other students: exam countdowns, a week view for study sessions, spaced revision sessions about 21, 14, 7, 3 and 1 days before each exam, flashcard decks with reverse cards and CSV import/export, spaced repetition review (SM-2 style), a focus timer and progress charts for study minutes, time per module and flashcards. Saves in your browser, exports backups and prints. Works offline, with no account or subscription, and supports any language, including Arabic. Includes the offline HTML planner, an 18-page guide, 12 sample flashcards and templates. Study aid only; no grades or results are promised.
+
+- Price: £9.00 / €11.00
+- Buy in GBP: https://buy.stripe.com/eVqaEWdQwbz32Rf0Xk3oA0C
+- Buy in EUR: https://buy.stripe.com/3cI4gyfYE7iN3Vj49w3oA0D
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/university-study-exam-planner-spaced-repetition.html
+
+### 22. Thesis, Dissertation & Research Writing Organizer (Offline Browser Tool + Templates) — Choose Your Price
+
+Offline organizer for a thesis, dissertation or research paper: record project details, deadline, word target and research questions; plan chapters with target and current word counts, status and due dates; keep a source library with key ideas in your own words, relevance, chapter links and reading status; record supervisor meetings, agreed actions and feedback and track feedback to completion; set milestones and log writing sessions; use the submission checklist and record risks and blockers. Works offline, with no account or subscription, and supports any language, including Arabic. Includes the offline HTML organizer, a 17-page guide and templates. For organising your own work; not a ghostwriting service. No grades or results are promised.
+
+- Price: Choose your price: suggested £7 / €8, minimum £3 / €4
+- Pay in GBP: https://buy.stripe.com/14A6oGcMsbz32RfeOa3oA0E · Pay in EUR: https://buy.stripe.com/cNi7sKbIoeLfgI5bBY3oA0F
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/thesis-dissertation-research-writing-organizer.html
+
+### 23. Stock Control & Reorder Planner (Offline Browser Tool + Templates)
+
+Offline browser tool that reads a stock list (CSV) and calculates available stock, reorder point, target level, days of cover, one of 7 stock statuses and a suggested order quantity (respecting case size, minimum order quantity and max stock), with estimated order value kept separate per currency. Suggested orders are grouped by supplier. Exports stock plan CSV, suggested orders CSV, printable HTML report and edited stock list. Includes a 16-page A4 guide, stock list template, fictional sample data with sample outputs, and templates for stock counts, supplier lead times, safety stock and reorder decisions. Planning aid only; not financial advice.
+
+- Price: £29.00 / €34.00
+- Buy in GBP: https://buy.stripe.com/aFa7sK9Agbz3fE18pM3oA0G · Buy in EUR: https://buy.stripe.com/dRm7sK13K46BbnL6hE3oA0H
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/stock-control-reorder-planner.html
+
+### 24. SOP & Process Documentation Kit (Offline SOP Builder + Templates)
+
+Offline browser builder for standard operating procedures (SOPs) with document control, purpose, scope, responsibilities, numbered steps (who, action, expected result, decision/exception), records and revision history. Includes a 14-point completeness check, review-date flags (due soon / overdue), SOP library with search, duplicate, JSON backup and import, printable HTML export with sign-off table, Markdown export, print/PDF and SOP register CSV export. Includes a 16-page A4 guide, three fictional sample SOPs with exports, and templates for process inventory, SOP register, review log, training sign-off and audit observations. General guidance only; not legal or compliance advice.
+
+- Price: £27.00 / €32.00
+- Buy in GBP: https://buy.stripe.com/8x2bJ0bIogTn9fDcG23oA0I · Buy in EUR: https://buy.stripe.com/aFa14m7s8bz3fE19tQ3oA0J
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/sop-process-documentation-kit.html
+
+### 25. Project & Role Handover Kit (Offline Handover Planner + Templates)
+
+Offline browser planner for project, role, temporary cover and client project handovers: status and next steps, commitments, decisions and assumptions, risks, contacts and locations, access and recurring duties, walkthrough and receiver questions, acceptance. Completeness check (15 or 16 checks), readiness with reasons, open and overdue items, handover list with search, duplicate, JSON backup and import; exports handover pack and one-page summary (printable HTML), Markdown, CSV and a handover register CSV. Includes a 16-page A4 guide, 10 editable DOCX templates and checklists, an XLSX handover workbook (register, open items tracker, timeline) and labelled fictional examples. General templates only; not legal or HR advice.
+
+- Price: £29.00 / €34.00
+- Buy in GBP: https://buy.stripe.com/3cI14meUAauZ63rdK63oA0K · Buy in EUR: https://buy.stripe.com/cNi28q6o446BfE16hE3oA0L
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/project-role-handover-kit.html
 
 ## Delivery
 
@@ -118,3 +209,25 @@ Non-exclusive, non-transferable licence for the buyer's own internal business us
 General business resources, not legal, tax, accounting or financial advice. AI output should be checked by a person. No sales, savings, income or other results are guaranteed.
 
 Support: adriantapciuc.uk@yahoo.com
+
+## Shared checkout page
+
+Choose a product and currency on the shared checkout page, which then opens that product's secure Stripe checkout: https://adrian-global-ai-checkout.vercel.app/
+
+## Business WhatsApp contact
+
+For product questions and customer support, you can contact UNITED ADMINISTRATION & SERVICES GROUP LTD (UK company 16927552), trading as ADRIAN GLOBAL AI TAPCIUC, on WhatsApp. WhatsApp: [+44 7438 301963](https://wa.me/447438301963)
+
+This is the official business WhatsApp contact of the seller. Messages are welcome for questions about the products, orders, delivery and support. Please do not send card details by WhatsApp.
+
+## Support our work (optional)
+
+If our free resources helped you, you can support ADRIAN GLOBAL AI TAPCIUC with a voluntary contribution via PayPal. This is not a charitable donation and does not buy a product; to buy a product, use its checkout link.
+
+[Support via PayPal (optional)](https://www.paypal.me/TapciucAdrian386)
+
+## Contact
+
+UNITED ADMINISTRATION & SERVICES GROUP LTD (Company No. 16927552, England and Wales), trading as ADRIAN GLOBAL AI TAPCIUC.
+
+Questions about our digital products, or sending your Stripe receipt to receive purchased files: email adriantapciuc.uk@yahoo.com or message our business WhatsApp [+44 7438 301963](https://wa.me/447438301963).
