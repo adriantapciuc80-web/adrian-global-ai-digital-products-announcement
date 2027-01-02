@@ -198,6 +198,14 @@ Offline browser planner for project, role, temporary cover and client project ha
 - Buy in GBP: https://buy.stripe.com/3cI14meUAauZ63rdK63oA0K · Buy in EUR: https://buy.stripe.com/cNi28q6o446BfE16hE3oA0L
 - Product page: https://adrian-global-ai-digital-products.vercel.app/products/project-role-handover-kit.html
 
+### 26. Overdue Invoice & Payment Reminder Kit (Offline Tracker + Templates) — Choose Your Price
+
+Help your business keep track of sent invoices and follow up on late payments. The offline browser tracker and the Excel workbook calculate outstanding amounts and show which reminders are due. The kit includes 10 editable Word templates and a 5-page English guide. The customer reviews and sends every reminder: the kit does not send messages automatically and does not connect to accounting software or banks. General administrative templates only; not legal, debt-collection or accounting advice. No payment results are guaranteed.
+
+- Price: Choose your price: suggested £15 / €17 (minimum £5 / €6)
+- Pay in GBP: https://buy.stripe.com/00waEW4fWgTngI59tQ3oA0M · Pay in EUR: https://buy.stripe.com/cNi3cucMs1Yt3Vj49w3oA0N
+- Product page: https://adrian-global-ai-digital-products.vercel.app/products/overdue-invoice-payment-reminder-kit.html
+
 ## Delivery
 
 Digital product files. After payment, email adriantapciuc.uk@yahoo.com with your Stripe receipt to receive your files.

@@ -35,6 +35,7 @@
 - Stock Control & Reorder Planner (Offline Browser Tool + Templates): £29.00 (GBP) https://buy.stripe.com/aFa7sK9Agbz3fE18pM3oA0G (EUR €34.00: https://buy.stripe.com/dRm7sK13K46BbnL6hE3oA0H) — product page: https://adrian-global-ai-digital-products.vercel.app/products/stock-control-reorder-planner.html
 - SOP & Process Documentation Kit (Offline SOP Builder + Templates): £27.00 (GBP) https://buy.stripe.com/8x2bJ0bIogTn9fDcG23oA0I (EUR €32.00: https://buy.stripe.com/aFa14m7s8bz3fE19tQ3oA0J) — product page: https://adrian-global-ai-digital-products.vercel.app/products/sop-process-documentation-kit.html
 - Project & Role Handover Kit (Offline Handover Planner + Templates): £29.00 (GBP) https://buy.stripe.com/3cI14meUAauZ63rdK63oA0K (EUR €34.00: https://buy.stripe.com/cNi28q6o446BfE16hE3oA0L) — product page: https://adrian-global-ai-digital-products.vercel.app/products/project-role-handover-kit.html
+- Overdue Invoice & Payment Reminder Kit (Offline Tracker + Templates) — Choose Your Price: suggested £15 (GBP, minimum £5) https://buy.stripe.com/00waEW4fWgTngI59tQ3oA0M (EUR suggested €17, minimum €6: https://buy.stripe.com/cNi3cucMs1Yt3Vj49w3oA0N) — product page: https://adrian-global-ai-digital-products.vercel.app/products/overdue-invoice-payment-reminder-kit.html
 
 ## Shared checkout page
 
